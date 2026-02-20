@@ -1,0 +1,5 @@
+instruction,v1_cached,v2_cached
+FROM alpine,no,no
+COPY message.txt,no,yes
+RUN apk add --no-cache curl wget,no,no
+CMD ["cat" "/message.txt"],no,no
